@@ -246,6 +246,9 @@ section {
   justify-content: center;
   transition: all 1s ease;
   -webkit-transition: all 1s ease;
+  /* CSS Failsafe - Auto hide after 3 seconds */
+  animation: autoHidePreloader 3s ease forwards;
+  -webkit-animation: autoHidePreloader 3s ease forwards;
 }
 
 .preloader.opacity-0 {
@@ -285,6 +288,19 @@ section {
     transform: rotate(360deg);
     -webkit-transform: rotate(360deg);
   }
+}
+
+/* Auto-hide preloader animation */
+@keyframes autoHidePreloader {
+  0% { opacity: 1; visibility: visible; }
+  90% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; display: none; }
+}
+
+@-webkit-keyframes autoHidePreloader {
+  0% { opacity: 1; visibility: visible; }
+  90% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; display: none; }
 }
 /* End: Preloader */
 
@@ -580,6 +596,106 @@ nav {
   background-color: #555; /* Add a dark-grey background on hover */
   transform: scale(1.1);
   transition: 0.3s;
+}
+
+/* Countdown Timer Styling */
+.countdown-container {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.countdown-title {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+.countdown-timer {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.countdown-item {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 1.5rem 1rem;
+  min-width: 80px;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.countdown-item:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.countdown-number {
+  display: block;
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.countdown-label {
+  display: block;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  margin-top: 0.5rem;
+}
+
+.countdown-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+/* Responsive countdown */
+@media (max-width: 575.98px) {
+  .countdown-timer {
+    gap: 0.8rem;
+  }
+  
+  .countdown-item {
+    padding: 1rem 0.5rem;
+    min-width: 60px;
+  }
+  
+  .countdown-number {
+    font-size: 1.8rem;
+  }
+  
+  .countdown-label {
+    font-size: 0.75rem;
+  }
+  
+  .countdown-title {
+    font-size: 1.2rem;
+  }
 }
 
 /* End: Header Section Styling */

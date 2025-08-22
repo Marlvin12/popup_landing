@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HeyU Landing Page — #2 PSD To HTML Coversion</title>
+    <title>PopUp: Campus Event Discovery App — Don't Miss Out. Plug In.</title>
 
     <!-- Favicon -->
 
@@ -43,22 +43,22 @@
     <!-- Required Social Preview MetaTags -->
 
     <!-- Primary Meta Tags -->
-    <meta name="title" content="HeyU Landing Page — #2 PSD To HTML Coversion" />
+    <meta name="title" content="PopUp: Campus Event Discovery App — Don't Miss Out. Plug In." />
     <meta
       name="description"
-      content="HeyU is an open source single page App Landing page website PSD to HTML template. This is my #2 PSD To HTML Conversion. Best of Luck To Me ☻"
+      content="PopUp is the ultimate real-time campus event discovery platform that transforms how college students connect, explore, and experience campus life. Discover events before they're gone, connect with peers, and never miss out on campus buzz."
     />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://alnahian2003.github.io/heyu" />
+    <meta property="og:url" content="#" />
     <meta
       property="og:title"
-      content="HeyU Landing Page — #2 PSD To HTML Coversion"
+      content="PopUp: Campus Event Discovery App — Don't Miss Out. Plug In."
     />
     <meta
       property="og:description"
-      content="HeyU is an open source single page App Landing page website PSD to HTML template. This is my #2 PSD To HTML Conversion. Best of Luck To Me ☻"
+      content="PopUp is the ultimate real-time campus event discovery platform that transforms how college students connect, explore, and experience campus life. Discover events before they're gone!"
     />
     <meta property="og:image" content="images/preview.png" />
 
@@ -66,15 +66,15 @@
     <meta property="twitter:card" content="summary_large_image" />
     <meta
       property="twitter:url"
-      content="https://alnahian2003.github.io/heyu"
+      content="#"
     />
     <meta
       property="twitter:title"
-      content="HeyU Landing Page — #2 PSD To HTML Coversion"
+      content="PopUp: Campus Event Discovery App — Don't Miss Out. Plug In."
     />
     <meta
       property="twitter:description"
-      content="HeyU is an open source single page App Landing page website PSD to HTML template. This is my #2 PSD To HTML Conversion. Best of Luck To Me ☻"
+      content="PopUp is the ultimate real-time campus event discovery platform that transforms how college students connect, explore, and experience campus life. Discover events before they're gone!"
     />
     <meta property="twitter:image" content="images/preview.png" />
 
@@ -91,6 +91,33 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/grid.css" />
     <!-- End: Main CSS File -->
+    
+    <!-- Failsafe Preloader Removal -->
+    <script>
+      // Immediately hide preloader when this script runs
+      (function() {
+        function hidePreloader() {
+          var preloader = document.querySelector('.preloader');
+          if (preloader) {
+            preloader.style.opacity = '0';
+            preloader.style.transition = 'opacity 0.3s ease';
+            setTimeout(function() {
+              preloader.style.display = 'none';
+            }, 300);
+          }
+        }
+        
+        // Try multiple approaches to ensure preloader is hidden
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', hidePreloader);
+        } else {
+          hidePreloader();
+        }
+        
+        // Backup - force hide after 1 second no matter what
+        setTimeout(hidePreloader, 1000);
+      })();
+    </script>
   </head>
   <body>
     <!-- Preloader -->
@@ -102,7 +129,7 @@
     <header id="home">
       <nav>
         <div class="navbar-logo">
-          <a href="#" class="logo">HeyU</a>
+          <a href="#" class="logo">PopUp</a>
         </div>
         <div id="navbar">
           <ul>
@@ -134,17 +161,36 @@
           <div class="col span_1_of_2">
             <div class="hero-description">
               <h1>
-                Simple, safe <br />
-                & beautiful.
+                Don't Miss Out.<br />
+                Plug In.
               </h1>
               <p>
-                With <span class="bold-text">HeyU</span>, you'll get fast,
-                simple, secure messaging!
+                With <span class="bold-text">PopUp</span>, discover real-time campus events,
+                connect with peers, and experience the buzz of university life!
               </p>
 
-              <a href="#download" class="btn"
-                ><span class="download-btn"> Download Now</span></a
-              >
+              <div class="countdown-container">
+                <div class="countdown-title">PopUp Launches In:</div>
+                <div class="countdown-timer" id="countdown">
+                  <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                  </div>
+                  <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                  </div>
+                  <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                  </div>
+                  <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                  </div>
+                </div>
+                <div class="countdown-subtitle">Get ready to never miss out again!</div>
+              </div>
             </div>
           </div>
           <div class="col span_1_of_2">
@@ -196,13 +242,12 @@
         <div class="col span_1_of_2">
           <div class="section-description features-description col1">
             <h2 class="stylish_heading">
-              Easy Messaging <span class="red_dot">.</span>
+              Real-Time Discovery <span class="red_dot">.</span>
             </h2>
             <p class="little-description">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat.
+              Find live events happening now on your campus with countdown timers and capacity indicators. 
+              Our geospatial search shows events within walking distance, while heat scoring reveals 
+              which events are trending and gaining momentum right now.
             </p>
           </div>
         </div>
@@ -211,13 +256,12 @@
         <div class="col span_1_of_2">
           <div class="section-description features-description">
             <h2 class="stylish_heading">
-              Keep in touch <span class="red_dot">.</span>
+              Social Connection <span class="red_dot">.</span>
             </h2>
             <p class="little-description">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat.
+              Connect with campus-verified students through shared event attendance. 
+              See which friends are going to events, discover new people through 
+              real-time chat, and turn every event into a friendship opportunity.
             </p>
           </div>
         </div>
@@ -239,51 +283,51 @@
         <div class="col span_1_of_3">
           <div class="bubble">
             <p class="message">
-              "Lorem ipsum dolor sit amet, onsectetur adipisicing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim"
+              "PopUp helped me discover an amazing underground music event I never 
+              would have found! Made three new friends and found my new favorite band. 
+              This app is changing my campus experience."
             </p>
-            <span class="company-name">Booking.com</span>
+            <span class="company-name">UCLA Student</span>
           </div>
           <div class="client-info">
             <img class="avatar" src="images/avatar1.jpg" alt="" />
             <div class="name">
-              <h4>John Doe</h4>
-              <p class="role">CEO</p>
+              <h4>Sarah Chen</h4>
+              <p class="role">Junior, Psychology</p>
             </div>
           </div>
         </div>
         <div class="col span_1_of_3">
           <div class="bubble">
             <p class="message">
-              "Lorem ipsum dolor sit amet, onsectetur adipisicing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim"
+              "No more FOMO! PopUp's real-time notifications saved me from missing 
+              the best study group session before finals. The social features 
+              helped me connect with people in my major."
             </p>
-            <span class="company-name">Airnbnb</span>
+            <span class="company-name">NYU Student</span>
           </div>
           <div class="client-info">
             <img class="avatar" src="images/avatar2.jpg" alt="" />
             <div class="name">
-              <h4>John Doe</h4>
-              <p class="role">CEO</p>
+              <h4>Marcus Johnson</h4>
+              <p class="role">Senior, Engineering</p>
             </div>
           </div>
         </div>
         <div class="col span_1_of_3">
           <div class="bubble">
             <p class="message">
-              "Lorem ipsum dolor sit amet, onsectetur adipisicing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim"
+              "As a shy freshman, PopUp was a game-changer. The app showed me events 
+              happening right in my dorm area and helped me build my social circle. 
+              Now I'm a campus event coordinator!"
             </p>
-            <span class="company-name">Symu.co</span>
+            <span class="company-name">Stanford Student</span>
           </div>
           <div class="client-info">
             <img class="avatar" src="images/avatar3.jpg" alt="" />
             <div class="name">
-              <h4>John Doe</h4>
-              <p class="role">CEO</p>
+              <h4>Emma Rodriguez</h4>
+              <p class="role">Sophomore, Communications</p>
             </div>
           </div>
         </div>
@@ -297,10 +341,10 @@
         <div class="col span_1_of_3 first-col">
           <div class="first-item">
             <div class="item-description">
-              <h4>Start conversation</h4>
+              <h4>Discover Events</h4>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-                eiusmod tempor incididunt ut
+                Browse real-time events happening on your campus with live updates, 
+                countdown timers, and proximity-based search
               </p>
             </div>
             <div class="item-icon1">
@@ -324,10 +368,10 @@
           </div>
           <div class="first-item">
             <div class="item-description">
-              <h4>Make a free call</h4>
+              <h4>Connect & Chat</h4>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-                eiusmod tempor incididunt ut
+                Join event discussions, coordinate meetups with friends, 
+                and connect with campus-verified students in real-time
               </p>
             </div>
             <div class="item-icon1">
@@ -373,10 +417,10 @@
               </svg>
             </div>
             <div class="item-description">
-              <h4>Take a picture</h4>
+              <h4>Share & Create</h4>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-                eiusmod tempor incididunt ut
+                Post photos from events, create your own campus gatherings, 
+                and build your buzz score through engagement
               </p>
             </div>
           </div>
@@ -397,10 +441,10 @@
               </svg>
             </div>
             <div class="item-description">
-              <h4>Send your video</h4>
+              <h4>Experience & Grow</h4>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-                eiusmod tempor incididunt ut
+                Attend events, earn achievement badges, build your campus reputation, 
+                and never miss out on the buzz of university life
               </p>
             </div>
           </div>
@@ -413,18 +457,18 @@
     <section id="subscribe">
       <div class="row">
         <h2 class="stylish_heading">
-          Subscribe to our newsletter <span class="red_dot">.</span>
+          Never miss campus buzz <span class="red_dot">.</span>
         </h2>
         <p class="">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna.
+          Get weekly updates on trending events, exclusive campus gatherings, 
+          and be the first to know about mystery pop-ups happening near you.
         </p>
       </div>
       <div class="subscribe-form">
         <input
           class="form-input"
           type="email"
-          placeholder="Your email address"
+          placeholder="Your .edu email address"
           required
         />
         <input type="submit" class="btn subscribe-btn" value="Subscribe" />
@@ -437,11 +481,11 @@
       <div class="row">
         <img class="app-logo" src="images/app_logo.png" alt="" />
         <h2 class="stylish_heading">
-          Download the app <span class="red_dot">.</span>
+          Download PopUp <span class="red_dot">.</span>
         </h2>
         <p class="">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-          eiusmod tempor incididunt ut labore et.
+          Transform your campus experience. Discover events before they're gone, 
+          connect with peers, and never miss out on the buzz of university life.
         </p>
 
         <a href="javascript:void()">
